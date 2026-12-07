@@ -234,3 +234,9 @@ footer .btn{background:#fffaf5;color:var(--wine);border:1px solid var(--gold);bo
   main{max-width:560px;box-shadow:0 0 70px rgba(80,50,30,.16)}
   body .music-btn{right:max(16px,calc(50vw - 280px + 16px))}
 }
+
+.invo .iv2{margin-top:2px;letter-spacing:2px}
+.bless-line{font:500 11.5px var(--caps);letter-spacing:2.6px;text-transform:uppercase;color:var(--gold-d);max-width:300px;margin:0 auto 18px;line-height:1.7}
+.hosts{font-family:var(--name);font-weight:500;font-size:clamp(19px,5.6vw,25px);white-space:nowrap;line-height:1.3;color:var(--wine);margin:2px auto 14px;letter-spacing:.5px}
+#invite .p-amp{font-size:26px}
+footer .seal-mini span{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15px;background:linear-gradient(175deg,#8a4e4a,#6e3a37 55%,#93595a);-webkit-background-clip:text;background-clip:text;color:transparent}

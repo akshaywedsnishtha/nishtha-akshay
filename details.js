@@ -81,7 +81,7 @@ window.DETAILS = {
   /* Sign-off. Each side has its own. */
   loveFrom: {
     title: "With lots of love",
-    bride: { names: ["Aastha & Sundar Gadhiya"], photos: ["family1.jpg"] },
+    bride: { names: ["Poorvi & Hitesh Mataliya", "Aastha & Sundar Gadhiya"], photos: ["family1.jpg"] },
     groom: { names: ["Ami Bhatia"], photos: [] }
   },
 
